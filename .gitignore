@@ -1,0 +1,15 @@
+# Environment files (contains secrets)
+.env
+
+# Composer dependencies
+/vendor/
+
+# IDE/Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,210 @@
+/* GLOBAL PAGE STYLE */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6fc;
+    color: #333;
+}
+
+/* LAYOUT: SIDEBAR + MAIN */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #1f2937;
+    color: white;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.sidebar a {
+    color: #d1d5db;
+    text-decoration: none;
+    margin: 12px 0;
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background: #374151;
+    color: white;
+}
+
+/* MAIN CONTENT */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    border: 1px solid rgba(0,0,0,0.04);
+}
+
+h2, h3 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+/* FORM INPUTS */
+input, select {
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 15px;
+    border: 1px solid #dcdfe6;
+    border-radius: 10px;
+    background: #fafafa;
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #6366f1;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.2);
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 18px;
+    background: #6366f1;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+/* TABLE (TASK LIST) */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table th, .table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+    background: #f3f4f6;
+    text-align: left;
+    font-weight: 600;
+}
+
+/* STATUS BADGES */
+.status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+.status.pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status.in_progress {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.status.done {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+/* Chatbot box */
+.chatbox {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.chatbox form {
+    display: flex;
+    gap: 10px;
+}
+
+.chatbox input {
+    flex: 1;
+}
+
+
+/* ACTION BUTTONS (Detail / Update / Delete) */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions a {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+/* Detail */
+.btn-detail {
+    background: #6b7280;
+    color: white;
+}
+
+.btn-detail:hover {
+    background: #4b5563;
+}
+
+/* Update */
+.btn-update {
+    background: #6366f1;
+    color: white;
+}
+
+.btn-update:hover {
+    background: #4f46e5;
+}
+
+/* Delete */
+.btn-delete {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+}
+
+
+
