@@ -25,6 +25,7 @@ $tasks = mysqli_query($conn, "SELECT * FROM tasks ORDER BY deadline ASC");
                 <tr>
                     <th>Task</th>
                     <th>Assigned To</th>
+                    <th>Description</th>
                     <th>Deadline</th>
                     <th>Status</th>
                     <th>Aksi</th>
@@ -34,6 +35,7 @@ $tasks = mysqli_query($conn, "SELECT * FROM tasks ORDER BY deadline ASC");
                     <tr>
                         <td><?= $t['title'] ?></td>
                         <td><?= $t['assigned_to'] ?></td>
+                        <td><?= $t['description'] ?></td>
                         <td><?= $t['deadline'] ?></td>
 
                         <td>

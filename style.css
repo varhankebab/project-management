@@ -84,6 +84,25 @@ input:focus, select:focus {
     outline: none;
 }
 
+textarea {
+    padding: 12px;
+    width: 100%;
+    min-height: 100px;
+    margin-bottom: 15px;
+    border: 1px solid #dcdfe6;
+    border-radius: 10px;
+    background: #fafafa;
+    font-size: 14px;
+    resize: vertical; /* cuma bisa digeser ke bawah, bukan ke samping */
+}
+
+textarea:focus {
+    border-color: #6366f1;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.2);
+    outline: none;
+}
+
 /* BUTTON */
 button {
     padding: 12px 18px;
@@ -206,5 +225,48 @@ button:hover {
     background: #dc2626;
 }
 
+/*
+/* CONTAINER GRUP EMAIL */
+.email-input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+    align-items: center; 
+}
 
+/* INPUT DI DALAM GRUP EMAIL */
+.email-input-group input {
+    margin-bottom: 0; 
+    flex: 1; 
+}
+
+/* TOMBOL ADD (+) DAN REMOVE (-) */
+.btn-add-email, .btn-remove-email {
+    width: 38px;      
+    height: 42px;     
+    padding: 0;       
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    flex-shrink: 0;   
+}
+
+.btn-add-email {
+    background-color: #89a58f; 
+}
+
+.btn-add-email:hover {
+    background-color: #89a58f;
+}
+
+.btn-remove-email {
+    background-color: #ef4444; 
+}
+
+.btn-remove-email:hover {
+    background-color: #dc2626;
+}
 
